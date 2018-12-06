@@ -1,7 +1,7 @@
 Podemos combinar las luces y los sonidos en la forma que queramos
   
   
-![](https://github.com/JaledMC/Learning-with-Python/blob/master/arduino/wiki_images/buz_leds.png)  
+![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/buz_leds.png)  
   
   
 void setup() {           	  
