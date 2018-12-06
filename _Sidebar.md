@@ -14,7 +14,5 @@
 * [Robot](https://github.com/JaledMC/Learning-arduino/wiki/Robot)
 * [Ultrasound](https://github.com/JaledMC/Learning-arduino/wiki/Ultrasound)
 * [Theremin](https://github.com/JaledMC/Learning-arduino/wiki/Theremin)
-* [Obstacle avoider]()
-* [](https://github.com/JaledMC/Learning-arduino/wiki/Obstacle-avoider)
+* [Obstacle avoider](https://github.com/JaledMC/Learning-arduino/wiki/Obstacle-avoider)
 * [Bluetooth](https://github.com/JaledMC/Learning-arduino/wiki/Bluetooth)
-* []()
