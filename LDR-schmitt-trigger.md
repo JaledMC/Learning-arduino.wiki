@@ -1,7 +1,7 @@
 Todos hemos oído alguna vez que si apagamos y encendemos las bombillas de forma intermitente estas se pueden fundir. Si es cierto que en general deberíamos evitar este funcionamiento con muchos aparatos, para evitar consumos mayores y averías. En el caso anterior, si el valor de la luz era cercano a 500, los leds se apagarían y encenderían de forma intermitente. Por ello utilizamos dos niveles de disparo (ventana). De esta forma, para cambiar el estado de los leds, el valor de la luz debe atravesar dos niveles, no uno solo, que estando suficientemente separados, evitan los parpadeos. 
   
   
-![](https://github.com/JaledMC/Learning-with-Python/blob/master/arduino/wiki_images/ldr.png)
+![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/ldr.png)
   
   
 int luz=0; //variable donde guardamos el nivel de luz  
