@@ -1,6 +1,6 @@
 Ahora podemos utilizar la distancia medida, por ejemplo, para cambiar las notas musicales de un altavoz, y construir un sencillo theremin.
 
-![](https://github.com/JaledMC/Learning-with-Python/blob/master/arduino/wiki_images/ultrasound.png)
+![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/ultrasound.png)
 
 Con la función de decisión “if”, podemos elegir la nota musical que queremos que suene
 
