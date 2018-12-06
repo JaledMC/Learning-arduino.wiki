@@ -1,7 +1,7 @@
 Circuito que hace parpadear el led. Los tiempos de encendido y apagado se pueden ajustar cambiando simplemente la cifra de los delays.  
 El arduino normalmente funciona a 5 voltios, y cuando el pin encienda el led lo va a hacer a esa tensión. Los led rojos funcionan a unos 2 voltios, y se quemaría. Debemos poner una resistencia de al menos 220 ohmios o más.  
 
-![](https://github.com/JaledMC/Learning-with-Python/blob/master/arduino/wiki_images/blink.png)  
+![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/blink.png)  
 
 //el setup funciona una única vez al principio del programa o reiniciarse el arduino. Sirve //para configurar la funcion de los pines generalmente.   
 void setup() {           	   
