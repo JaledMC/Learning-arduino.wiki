@@ -1,6 +1,6 @@
 Con unos botones y un piezo podemos construir un piano. Cada botón puede ser una nota. Podemos añadir más notas pulsando combinaciones de 2 o más botones.  
 
-![](https://github.com/JaledMC/Learning-with-Python/blob/master/arduino/wiki_images/piano.png)
+![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/piano.png)
   
 En este caso, los pines conectados a los botones deben ser configurados como  entradas con pinMode.  
 Se puede ajustar el tiempo que suena la nota con el duration del tone y el delay  
