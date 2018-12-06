@@ -21,3 +21,10 @@ void loop()
    digitalWrite(5, HIGH);  
    delay(500);  
 }  
+
+| A    | B    | MOTOR        |
+|------|------|--------------|
+| LOW  | LOW  | STOP         |
+| HIGH | LOW  | FORWARD      |
+| LOW  | HIGH | REVERSE      |
+| HIGH | HIGH | DINAMIC STOP |
