@@ -1,4 +1,4 @@
-![](https://github.com/JaledMC/Learning-with-Python/blob/master/arduino/wiki_images/knight_rider.png)  
+![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/knight_rider.png)  
 
 Circuito de secuencias de luces. En este caso, imita al coche fantástico Como antes, cada led debe llevar su resistencia, y los tiempos pueden ajustarse en los delays. Se necesita una protoboard por el mayor número de conexiones.  
 
