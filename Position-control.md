@@ -1,6 +1,6 @@
 Podemos controlar el movimiento de un servo con un potenciómetro, haciendo que aquel gire proporcionalmente según giramos la rueda del sensor.
 
-![](https://github.com/JaledMC/Learning-with-Python/blob/master/arduino/wiki_images/servo_pot.png)
+![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/servo_pot.png)
 
 Hay que tener en cuenta que los valores del  sensor van de 0 a 1023, mientras que el servo solo puede girar de 0 a 120 grados. Así que no podemos volcar directamente la posición de uno en el otro. Tenemos que establecer una proporción. La función mapping aplicar una regla de 3 entre ambas medidas.
 
