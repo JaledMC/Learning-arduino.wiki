@@ -2,7 +2,7 @@
 
 Blinking circuit. Both delays are important, unless you have superhero eyes to detect fast switch. Change their values to  adjust on/off times.
 
-Arduino pins use 5V, while leds usually work with 1.7 ~ 2 V at 20 mAh. We should use a resistor to protect our component. Typical values go from 220 to 330 ohm, but you can use the formula:
+Arduino pins use 5V, while leds usually work with 1.7 ~ 2 V at 20 mAh. We should use a resistor to protect our component. Typical values go from 220 to 330 Ω, but you can use the formula:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=R&space;=&space;V&space;/&space;I" target="_blank"><img src="https://latex.codecogs.com/gif.latex?R&space;=&space;V&space;/&space;I" title="R = V / I" /></a>
 
