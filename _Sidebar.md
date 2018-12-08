@@ -1,4 +1,4 @@
-* [Home](https://github.com/JaledMC/Learning-arduino/wiki)
+* [Typical arduino errors](https://github.com/JaledMC/Learning-arduino/wiki/Typical-arduino-errors)
 * [Blink](https://github.com/JaledMC/Learning-arduino/wiki/Blink)
 * [Knight rider](https://github.com/JaledMC/Learning-arduino/wiki/Knight-rider)
 * [Sound](https://github.com/JaledMC/Learning-arduino/wiki/Sound)
