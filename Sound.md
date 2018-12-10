@@ -1,12 +1,11 @@
-Conectando un piezo pasivo o un altavoz, podemos podemos producir las notas y frecuencias que deseamos. Utilizamos la función tone(pin, frecuencia, duration), en la cual, como se ve, hay que introducir el pin al que está conectado el piezo, la frecuencia de la nota (en hertzios), y la duración. Esta función no requiere declarar el pinMode.
-Se puede utilizar tone sin especificar la duración, pero habrá que usar “noTone()” para apagar el pitido.  
-
-![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/buzzer.png)  
-
-En caso de usar un altavoz, hay que tener dos cosas en cuenta. Los altavoces suelen tener 8 o 4 ohmios de resistencia. Si conectamos el pin del arduino, que va a 5 voltios, pasará demasiada corriente, y se fundirá el pin. Debemos poner una resistencia para protegerlo, como hicimos con el led. La segunda es que dependiendo del tamaño del altavoz, necesitará más o menos potencia. Para que suene con buen volumen, quizás es necesario utilizar un transistor o un amplificador.  
- 
-![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/speaker.png)  
-
+# Overview
+With a passive piezo or a speaker, notes for different frequencies can be made. We use tone function 
+`tone(pin, frequency, duration)`  
+with freq in hertz and duration in milliseconds.This function doesn't need any pinMode declaration. We can use tone with no duration parameter, but we must call at the end `noTone()`  
+  
+Speakers usually have 8 or 4 ohmns resistance. If we connect it with an arduino pin, at 5v, the current would be so high. We must use a resistor to protect the pin. And, if it's a big speaker, transistor must be use for amplification.
+   
+  
 | Note | 0      | 1      | 2      | 3      | 4      | 5      | 6      | 7      | 8      | 9      |
 |------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
 | C    | 16.352 | 32.703 | 65.406 | 130.81 | 261.63 | 523.25 | 1046.5 | 2093   | 4186   | 8372   |
@@ -16,3 +15,10 @@ En caso de usar un altavoz, hay que tener dos cosas en cuenta. Los altavoces sue
 | G    | 24.5   | 48.999 | 97.999 | 196    | 392    | 783.99 | 1568   | 3136   | 6271.9 | 12544  |
 | A    | 27.5   | 55     | 110    | 220    | 440    | 880    | 1760   | 3520   | 7040   | 14080  |
 | B    | 30.868 | 61.735 | 123.47 | 246.94 | 493.88 | 987.77 | 1975.5 | 3951.1 | 7902.1 | 15804  |
+
+# Schematic
+![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/buzzer.png)  
+![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/speaker.png)
+
+# [Code](https://github.com/JaledMC/Learning-arduino/blob/master/code/sound/sound.ino)
+# [Ode of Joy](https://gist.github.com/spara/1832855)
