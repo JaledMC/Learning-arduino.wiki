@@ -1,34 +1,9 @@
+# Overview
+Light sequence circuits. Every led must has his resistor, and on/off time can be adjusted with delays. A protoboard is needed for the higher number of connections.
+
+Other effects are possible, turn on/off the same led before pass to the next one, or blink all the leds at the same time.
+
+# Schematic
 ![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/knight_rider.png)  
 
-Circuito de secuencias de luces. En este caso, imita al coche fantástico Como antes, cada led debe llevar su resistencia, y los tiempos pueden ajustarse en los delays. Se necesita una protoboard por el mayor número de conexiones.  
-
-void setup() {           	 
-  // configuramos los pines como salidas  
-  pinMode(2, OUTPUT);	   
-  pinMode(3, OUTPUT);	 
-  pinMode(4, OUTPUT);	 
-  pinMode(5, OUTPUT);	 
-}  
-
-//primero vamos encendiendo todos, uno a uno, y terminamos apagando, el último led //encendido se apagará el primero  
-
-
-void loop() {  
-  digitalWrite(13, HIGH);   // encendemos  
-  delay(1000);           	// esperamos  
-  digitalWrite(13, HIGH);   // encendemos  
-  delay(1000);           	// esperamos  
-  digitalWrite(13, HIGH);   // encendemos  
-  delay(1000);           	// esperamos  
-  digitalWrite(13, HIGH);   // encendemos  
-  delay(1000);           	// esperamos  
-//Ahora empezamos a apagar los leds  
-  digitalWrite(5, LOW);	// apagamos  
-  delay(1000);           	// esperamos  
-  digitalWrite(4, LOW);	// apagamos  
-  delay(1000);           	// esperamos  
-  digitalWrite(3, LOW);	// apagamos  
-  delay(1000);           	// esperamos  
-  digitalWrite(2, LOW);	// apagamos  
-  delay(1000);           	// esperamos  
-}  
+# [Code](https://github.com/JaledMC/Learning-arduino/blob/master/code/knight_rider/knight_rider.ino)
