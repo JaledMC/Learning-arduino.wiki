@@ -5,4 +5,4 @@ A servo is a motor with feedback to know his exact position. That means than we 
 # Schematics
 ![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/servo.png)
 
-# [Code]()
+# [Code](https://github.com/JaledMC/Learning-arduino/blob/master/code/Servo/Servo.ino)
