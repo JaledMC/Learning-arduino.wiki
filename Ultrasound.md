@@ -9,6 +9,6 @@ Remember:
 * They work better with flat surfaces. Angled objects reflects the wave to other directions.
 
 # Schematic
-![](https://github.com/JaledMC/Learning-with-Python/blob/master/arduino/wiki_images/ultrasound.png)
+![](https://github.com/JaledMC/Learning-arduino/blob/master/images/wiki_images/ultrasound.png)
 
 # [Code](https://github.com/JaledMC/Learning-arduino/blob/master/code/ultrasound/ultrasound.ino)
